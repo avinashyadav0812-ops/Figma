@@ -69,7 +69,8 @@ Figma
     </div>
 ```
 # OUTPUT
-![alt text](image.png)
-![alt text](image.png)
+<img width="1917" height="895" alt="image" src="https://github.com/user-attachments/assets/46631435-a9ea-4a17-936c-26124026ae07" />
+<img width="1916" height="900" alt="Screenshot 2026-12-13 102518" src="https://github.com/user-attachments/assets/b0e87674-205d-4b4d-a8e3-08c6efa84235" />
+
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
